@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>GlZEIRAS</title>
+
+  <!-- Link para o Font Awesome -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+
+  <!-- Link para a fonte Kanit -->
+  <link href="https://fonts.googleapis.com/css2?family=Kanit:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+  
+  <!-- Link para o seu CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- Modal de Aviso -->
+  <div id="avisoModal" class="aviso-modal">
+    <div class="aviso-conteudo">
+      <!-- Título e botão X na mesma linha -->
+      <div class="titulo-container">
+        <h2 class="titulo-aviso">🎧 BEM-VINDO AO HEARDLE DOS GL’s!</h2>
+        <button class="fechar" onclick="fecharAviso()">X</button>
+      </div>
+
+      <!-- Corpo da mensagem -->
+      <p>Como em todo bom Heardle, o objetivo aqui é simples: adivinhar a música a partir de um único trecho!</p>
+      <p>A cada erro, mais 1 segundo da música será liberado.</p>
+      <p><strong>⚠️ Atenção!</strong> Você tem um número limitado de tentativas e precisa digitar o nome exato do GL para acertar.</p>
+      <p class="destaque">Boa sorte, bom jogo — e que vença o ouvido mais afiado!</p>
+    </div>
+  </div>
+
+  <div id="finalScreen" class="final-screen hidden">
+<img src="imagens/fm.png" alt="Imagem Final" class="final-image" />
+  <h2 class="final-text">Parabéns! Você provou sua paixão por GL!</h2>
+</div>
+
+<audio id="finalMusic" src="musicas/final.mp3"></audio>
+
+
+  <div class="background"></div>
+
+  <div class="container">
+    <!-- Rodapé Superior com título e subtítulo -->
+    <div class="title-container">
+      <h1>GLZEIRAS</h1>
+      <p class="subtitle">HEARDLE</p>
+    </div>
+
+    <!-- Linha delimitadora do rodapé superior -->
+    <div class="title-line"></div>
+
+    <!-- Container dos botões Play e Skip centralizados -->
+    <div class="date-skip-container">
+      <!-- Botão Play -->
+      <button id="playBtn" class="btn play-btn">
+        <i class="fas fa-play"></i>
+      </button>
+      <button id="skipBtn" class="btn skip-btn" disabled>Skip</button>
+    </div>
+
+    <!-- Campo de input com botão enviar -->
+    <div class="input-submit-container">
+      <input type="text" id="guessInput" placeholder="Digite o nome da música..." autocomplete="off" />
+      <button id="submitGuess" class="btn btn-submit" disabled>Enviar</button>
+    </div>
+
+    <!-- Lista de tentativas (inicialmente oculta) -->
+    <div id="guessList" class="guesses hidden"></div> <!-- Lista de palpites começa oculta -->
+
+    <!-- Resposta revelada -->
+    <div id="answerReveal" class="answer-box hidden">
+      <span id="correctAnswer"></span>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <span class="footer-text">Made by Grunowzinha</span> <!-- Frase centralizada -->
+    <div class="social-icons-footer">
+      <!-- Instagram -->
+      <a href="https://www.instagram.com/grunowzinha/" target="_blank" class="social-icon">
+        <i class="fab fa-instagram"></i>
+      </a>
+
+      <!-- Discord -->
+      <a href="https://discord.com/users/grunowzinha" target="_blank" class="social-icon">
+        <i class="fab fa-discord"></i>
+      </a>
+
+      <!-- Twitch -->
+      <a href="https://www.twitch.tv/grunowzinha" target="_blank" class="social-icon">
+        <i class="fab fa-twitch"></i>
+      </a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
